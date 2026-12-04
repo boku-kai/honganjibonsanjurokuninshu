@@ -1,0 +1,210 @@
+{
+ "id": "w100",
+ "repo": "honganjibonsanjurokuninshu",
+ "repository": "https://github.com/boku-kai/honganjibonsanjurokuninshu",
+ "title": "本願寺本三十六人集",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://www.metmuseum.org/art/collection/search/53174",
+   "original": "https://images.metmuseum.org/CRDImages/as/original/DP-12232-289.jpg",
+   "license": "CC0 (The Met Open Access)",
+   "artist": "Fujiwara no Sadanobu",
+   "credit": "The Metropolitan Museum of Art, Mary Griggs Burke Collection, Gift of the Mary and Jackson Burke Foundation, 2015",
+   "description": "Poems from the Collection of Lady Ise (Ise shū), from the Nishi-Honganji Anthology of Thirty-Six Poets, also known as one of the Ishiyama fragments (Ishiyama-gire) (Hanging scroll)",
+   "date": "ca. 1112"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://www.metmuseum.org/art/collection/search/929149",
+   "original": "https://images.metmuseum.org/CRDImages/as/original/DP-43924-002.jpg",
+   "license": "CC0 (The Met Open Access)",
+   "artist": "Fujiwara no Sadanobu",
+   "credit": "The Metropolitan Museum of Art, Mary and Cheney Cowles Collection, Gift of Mary and Cheney Cowles, 2025",
+   "description": "Poems from Collection of Ki no Tsurayuki (Tsurayuki shū), Latter Part, from the Nishi-Honganji Anthology of Thirty-Six Poets, also known as one of the Ishiyama fragments (Ishiyama-gire) (Hanging scroll)",
+   "date": "ca. 1112"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/112.jpg",
+     "thumb": "ndl/1017892/thumbs/112.jpg",
+     "frame": 112,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000112",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      750,
+      440,
+      1030,
+      1590
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/113.jpg",
+     "thumb": "ndl/1017892/thumbs/113.jpg",
+     "frame": 113,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000113",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      740,
+      430,
+      1080,
+      1590
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/114.jpg",
+     "thumb": "ndl/1017892/thumbs/114.jpg",
+     "frame": 114,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000114",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      696,
+      456,
+      1104,
+      1592
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/115.jpg",
+     "thumb": "ndl/1017892/thumbs/115.jpg",
+     "frame": 115,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000115",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      712,
+      432,
+      1088,
+      1648
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/116.jpg",
+     "thumb": "ndl/1017892/thumbs/116.jpg",
+     "frame": 116,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000116",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      720,
+      408,
+      1056,
+      1648
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/117.jpg",
+     "thumb": "ndl/1017892/thumbs/117.jpg",
+     "frame": 117,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000117",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      740,
+      480,
+      1040,
+      1530
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/118.jpg",
+     "thumb": "ndl/1017892/thumbs/118.jpg",
+     "frame": 118,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000118",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      728,
+      432,
+      1064,
+      1624
+     ],
+     "rotate": -90
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1141978",
+   "title": "友鏡",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1141978",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1141978/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1141978/images/016.jpg",
+     "thumb": "ndl/1141978/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000016",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      376,
+      466,
+      1136,
+      1958
+     ]
+    },
+    {
+     "file": "ndl/1141978/images/017.jpg",
+     "thumb": "ndl/1141978/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000017",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      384,
+      516,
+      1112,
+      1938
+     ]
+    },
+    {
+     "file": "ndl/1141978/images/018.jpg",
+     "thumb": "ndl/1141978/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000018",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      392,
+      506,
+      1384,
+      1948
+     ]
+    }
+   ]
+  }
+ ]
+}
